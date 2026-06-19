@@ -16,9 +16,10 @@ import java.util.List;
  */
 @Entity
 @Table(name = "orders")
-@Data
-@AllArgsConstructor
+@Getter
+@Setter
 @NoArgsConstructor
+@AllArgsConstructor
 @Builder
 public class Order {
 
